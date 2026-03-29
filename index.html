@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Neon Password Gen</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <div class="glass-card">
+        <h2>Password Gen</h2>
+        
+        <div class="result-container">
+            <span id="password">P@ssw0rd123</span>
+            <button id="copyBtn" title="Nusxalash"><i class="far fa-clipboard"></i></button>
+        </div>
+
+        <div class="settings">
+            <div class="setting">
+                <label>Uzunlik: <span id="lengthVal">12</span></label>
+                <input type="range" id="length" min="4" max="20" value="12">
+            </div>
+            
+            <div class="setting-grid">
+                <label><input type="checkbox" id="uppercase" checked> ABC</label>
+                <label><input type="checkbox" id="numbers" checked> 123</label>
+                <label><input type="checkbox" id="symbols" checked> #$&</label>
+            </div>
+        </div>
+
+        <button id="generateBtn" class="main-btn">Yaratish</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
